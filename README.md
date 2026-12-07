@@ -19,7 +19,7 @@ The program starts with five sample records. Use the menu to list and register r
 
 The application uses an abstract `UniversityEntity` base class and focused capability interfaces: `CourseEnrollee`, `BillingAccount`, and `AdminUpdatable`. Each record type keeps its own rules, while the menu handles entities through these capabilities instead of concrete-class downcasts. Courses are stored as structured records with their unit counts, so dropping a course removes its actual units.
 
-See [DESIGN_NOTES.md](DESIGN_NOTES.md) for the class relationships, design rationale, retained billing policies, corrections to the starter program, and evaluation considerations.
+See [DESIGN_NOTES.md](DESIGN_NOTES.md) for the class relationships, design rationale, current billing behavior, known policy discrepancy, and evaluation considerations.
 
 ## Repository structure
 
@@ -27,6 +27,7 @@ See [DESIGN_NOTES.md](DESIGN_NOTES.md) for the class relationships, design ratio
 src/edu/university/   Java source files
 DESIGN_NOTES.md       Architecture and refactoring notes
 README.md             Build, run, and project overview
+manuscript.zip        LaTeX manuscript source adapted from the DCS template
 ```
 
-The LaTeX manuscript and oral presentation are separate final-project deliverables.
+The LaTeX manuscript source is a working draft in `manuscript.zip`; import it into Overleaf to edit and compile. It still needs team metadata and final evaluation evidence. The oral presentation remains a separate final-project deliverable.
