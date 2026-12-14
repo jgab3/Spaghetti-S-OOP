@@ -29,5 +29,3 @@ DESIGN_NOTES.md       Architecture and refactoring notes
 README.md             Build, run, and project overview
 manuscript.zip        LaTeX manuscript source adapted from the DCS template
 ```
-
-The LaTeX manuscript source is a working draft in `manuscript.zip`; import it into Overleaf to edit and compile. It still needs team metadata and final evaluation evidence. The oral presentation remains a separate final-project deliverable.
